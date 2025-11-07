@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+    "Helvetica Neue", Arial;
+  background: #f8fafc;
+  color: #0f172a;
+}
+a {
+  color: #2900f7;
+  text-decoration: none;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 14px 20px;
+}
+.topbar .brand {
+  font-weight: 700;
+  font-size: 18px;
+}
+.mainnav {
+  background: #1f2937;
+  color: #e5e7eb;
+  padding: 10px 16px;
+  display: flex;
+  gap: 14px;
+}
+.mainnav a {
+  color: #e5e7eb;
+}
+.container {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: calc(100vh - 110px);
+}
+aside {
+  background: #ffffff;
+  padding: 16px;
+  border-right: 1px solid #e5e7eb;
+}
+main {
+  padding: 24px;
+}
+.footer {
+  background: #0f172a;
+  color: #e5e7eb;
+  padding: 12px 16px;
+  text-align: center;
+}
+.menu h3 {
+  margin: 10px 0 6px;
+  font-size: 15px;
+  color: #334155;
+}
+.menu a {
+  display: block;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  color: #0f172a;
+}
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+th,
+td {
+  border: 1px solid #e5e7eb;
+  padding: 8px;
+}
+th {
+  background: #f1f5f9;
+  text-align: left;
+}
+input,
+select,
+textarea {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  width: 100%;
+  background: #fff;
+}
+button,
+.btn {
+  padding: 9px 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-danger {
+  background: #ff0000;
+}
+.btn-secondary {
+  background: #000000;
+}
+.btn-light {
+  background: #000000;
+  color: #0f172a;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+@media (max-width: 960px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  aside {
+    border-right: none;
+    border-bottom: 1px solid #ffffff;
+  }
+}
+@media print {
+  .btn,
+  .mainnav,
+  aside,
+  .topbar,
+  .footer {
+    display: none;
+  }
+  main {
+    padding: 0;
+  }
+}
